@@ -1,0 +1,22 @@
+﻿@model Shop.Models.Product
+
+@{
+    ViewData["Title"] = Model.Name;
+}
+
+<h1>@Model.Name</h1>
+
+<dl class="row">
+    <dt class="col-sm-2">Category</dt>
+    <dd class="col-sm-10">
+        <a asp-action="Index" asp-route-category="@Model.Category">@Model.Category</a>
+    </dd>
+
+    <dt class="col-sm-2">Price</dt>
+    <dd class="col-sm-10">@Model.Price EGP</dd>
+
+    <dt class="col-sm-2">Description</dt>
+    <dd class="col-sm-10">@Model.Description</dd>
+</dl>
+
+<a asp-action="Index" class="btn btn-secondary">Back to products</a>
